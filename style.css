@@ -255,10 +255,9 @@ button {
 .hero-video {
   width: 100%;
   aspect-ratio: 16 / 9;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 6px;
-  border: 1px solid var(--gray-200);
-  background: var(--gray-100);
+  background: #fff;
 }
 
 /* ══════════════════════════════════════════════════════
